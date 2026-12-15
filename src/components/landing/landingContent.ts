@@ -9,7 +9,7 @@ export const SESSION_STEPS: SessionStep[] = [
   {
     title: "Pick the format",
     description:
-      "Americano or Mexicano, number of courts, points per match. Fixed partners if you need them.",
+      "Padel or tennis, Americano or Mexicano, singles or doubles. Set courts and points, and fix partners if you need them.",
   },
   {
     title: "Generate the rounds",
@@ -54,12 +54,12 @@ export const GALLERY_POSTERS: ScreenshotPoster[] = [
   },
   {
     src: "/images/landing/hybrid-cap.jpg",
-    alt: "RallyRank Hybrid Cap screen showing a player's calculated padel rating",
+    alt: "RallyRank Hybrid Cap screen showing a player's calculated rating",
     caption: "Hybrid Cap: your rating, calculated automatically",
   },
   {
     src: "/images/landing/find-clubs.jpg",
-    alt: "RallyRank club finder listing nearby padel clubs and their events",
+    alt: "RallyRank club finder showing a club page with members and events",
     caption: "Find clubs and their events",
   },
 ];
@@ -68,12 +68,12 @@ export const PLAYER_BENEFITS: PlayerBenefit[] = [
   {
     title: "Your rating, kept honest",
     description:
-      "Every match you play updates your Hybrid Cap, so club games stay balanced.",
+      "Every match you play updates your Hybrid Cap, with separate ratings for padel and tennis, so club games stay balanced.",
   },
   {
     title: "Find a club to play with",
     description:
-      "Browse clubs, see their upcoming sessions, and ask to join.",
+      "Browse padel and tennis clubs, see their upcoming sessions, and ask to join.",
   },
 ];
 

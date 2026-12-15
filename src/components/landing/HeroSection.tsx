@@ -7,10 +7,10 @@ export default function HeroSection() {
       <div className="mx-auto grid w-full max-w-6xl items-center gap-10 px-5 pb-16 pt-10 md:grid-cols-2 md:gap-12 md:px-8 md:pb-24 md:pt-16">
         <div className="flex flex-col items-start gap-6">
           <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#9FE870]">
-            Americano &amp; Mexicano organizer
+            Padel &amp; tennis session organizer
           </p>
           <h1 className="text-balance text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-            Run your padel session from one phone.
+            Run your padel or tennis session from one phone.
           </h1>
           <p className="max-w-xl text-pretty text-base leading-relaxed text-[#A1A1AA] md:text-lg">
             Generate rounds, enter scores court by court, put the live
